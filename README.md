@@ -1,9 +1,5 @@
 ## HELLO WORLD!
 
-Also check out [**Data Spec Labs**](https://github.com/data-spec-labs), where I am working on open data specification tooling and validators.
-
----
-
 ### Social Links
 
 - 💼 **LinkedIn** - https://www.linkedin.com/in/rajatgl17/
